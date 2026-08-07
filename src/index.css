@@ -3,29 +3,29 @@
 @theme {
   --font-sans: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, ui-sans-serif, sans-serif;
 
-  --color-brand-50: #eefbf7;
-  --color-brand-100: #d3f4ea;
-  --color-brand-200: #a7e9d6;
-  --color-brand-300: #71d7bd;
-  --color-brand-400: #3fbc9f;
-  --color-brand-500: #1fa287;
-  --color-brand-600: #14806c;
-  --color-brand-700: #0f6659;
-  --color-brand-800: #0d5147;
-  --color-brand-900: #0b433b;
+  --color-brand-50: #fff4ef;
+  --color-brand-100: #ffe3d6;
+  --color-brand-200: #ffc7ac;
+  --color-brand-300: #fca47d;
+  --color-brand-400: #f37f52;
+  --color-brand-500: #e35f32;
+  --color-brand-600: #c74a22;
+  --color-brand-700: #a23a1b;
+  --color-brand-800: #7e2e16;
+  --color-brand-900: #5c2311;
 
-  --color-ink-50: #f5f7f8;
-  --color-ink-100: #e8ecee;
-  --color-ink-200: #d3dade;
-  --color-ink-300: #adb9c0;
-  --color-ink-400: #7f8f99;
-  --color-ink-500: #5e7079;
-  --color-ink-600: #495962;
-  --color-ink-700: #38454d;
-  --color-ink-800: #232d33;
-  --color-ink-900: #101a24;
+  --color-ink-50: #faf8f6;
+  --color-ink-100: #efe9e4;
+  --color-ink-200: #ddd2c8;
+  --color-ink-300: #beae9f;
+  --color-ink-400: #96887a;
+  --color-ink-500: #75695d;
+  --color-ink-600: #5a5049;
+  --color-ink-700: #453d38;
+  --color-ink-800: #2b2521;
+  --color-ink-900: #1a1512;
 
-  --color-amber-warn: #b45309;
+  --color-amber-warn: #92400e;
   --color-danger: #b91c1c;
 
   --shadow-card: 0 1px 2px rgba(16, 26, 36, 0.04), 0 4px 16px rgba(16, 26, 36, 0.06);
