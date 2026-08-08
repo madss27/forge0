@@ -22,7 +22,7 @@ export function Appointment() {
     <PatientShell
       title="Your appointment"
       subtitle="Today"
-      onBack={() => navigate("/")}
+      onBack={() => navigate("/patient")}
       footer={
         !alreadyStarted ? (
           <Button className="w-full" size="lg" onClick={() => navigate("/precheckin")}>

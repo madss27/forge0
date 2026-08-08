@@ -9,12 +9,12 @@ import { Dashboard } from "./pages/dashboard/Dashboard";
 function App() {
   return (
     <Routes>
-      <Route path="/" element={<Login />} />
+      <Route path="/" element={<Dashboard />} />
+      <Route path="/patient" element={<Login />} />
       <Route path="/appointment" element={<Appointment />} />
       <Route path="/precheckin" element={<PreCheckIn />} />
       <Route path="/pass" element={<HospitalPass />} />
       <Route path="/queue" element={<LiveQueue />} />
-      <Route path="/dashboard" element={<Dashboard />} />
       <Route path="*" element={<Navigate to="/" replace />} />
     </Routes>
   );

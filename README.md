@@ -42,9 +42,9 @@ npm run dev
 
 Open the printed local URL (default `http://localhost:5173`).
 
-- **Patient app:** `/` (mobile-first — narrow your browser window, or open the printed "Network" URL on your
-  phone while it's on the same Wi-Fi as your laptop)
-- **Hospital / reception dashboard:** `/dashboard`
+- **Hospital / reception dashboard:** `/` (the default landing page)
+- **Patient app:** `/patient` (mobile-first — narrow your browser window, or open the printed "Network" URL on
+  your phone while it's on the same Wi-Fi as your laptop)
 
 To reproduce a fresh demo run, click **Reset demo** in the dashboard header (or just reload the page — state is
 in-memory only and resets on refresh).
@@ -54,7 +54,7 @@ in-memory only and resets on refresh).
 The whole flow below is designed to be run with the dashboard open in one window and the patient app in another
 (or on a phone) so the audience can see both sides react to each other live.
 
-1. **Patient app (`/`)** — Aisha Mohammed's profile, with a masked Emirates ID and an editable insurance/phone
+1. **Patient app (`/patient`)** — Aisha Mohammed's profile, with a masked Emirates ID and an editable insurance/phone
    field. Click **Continue**.
 2. **Appointment screen** — shows her 10:30 AM Dermatology appointment, the AI-predicted consultation time, a
    "recommended arrival" time (not a blanket "arrive 15 min early"), and a banner that Dr. Sara Ahmed is already
@@ -67,7 +67,7 @@ The whole flow below is designed to be run with the dashboard open in one window
    without ever taking a paper token.
 5. **Live Queue** — her real position, patients ahead, AI-estimated wait, and confidence level, with the explicit
    disclaimer that this is an estimate, not a guarantee.
-6. **Switch to `/dashboard`** — same Dermatology clinic from the hospital side: current patient, full queue table
+6. **Switch to `/` (dashboard)** — same Dermatology clinic from the hospital side: current patient, full queue table
    (type, scheduled time, check-in method, queue status, estimated duration/start, status).
 7. Click **Simulate Delay** — the in-consultation patient's duration increases, the doctor's "running behind"
    number grows, and predictions recompute for everyone behind them. Flip back to the patient app (or watch the

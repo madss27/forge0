@@ -63,7 +63,7 @@ export function Dashboard() {
               <p className="text-[11px] text-ink-400">Simulated clinic time</p>
               <p className="text-sm font-semibold text-ink-900">{clockLabel(virtualClock)}</p>
             </div>
-            <Link to="/" className="text-xs font-semibold text-brand-600 hover:text-brand-700">
+            <Link to="/patient" className="text-xs font-semibold text-brand-600 hover:text-brand-700">
               Open patient app ↗
             </Link>
             <Button size="sm" variant="ghost" onClick={resetDemo}>
